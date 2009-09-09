@@ -7,7 +7,7 @@ package com.kenai.jffi;
  * This class holds all the information that JFFI needs to correctly call a
  * native function.
  */
-public final class Function {
+public final class Function implements CallInfo {
     /** The native address of the context */
     private final long contextAddress;
 
@@ -104,7 +104,7 @@ public final class Function {
      *
      * @return The number of bytes required to store all paraameters of this function.
      */
-    final int getRawParameterSize() {
+    public final int getRawParameterSize() {
         return rawParameterSize;
     }
 
