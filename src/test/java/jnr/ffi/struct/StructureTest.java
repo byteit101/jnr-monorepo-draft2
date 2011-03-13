@@ -41,7 +41,7 @@ public class StructureTest {
         byte struct_field_Signed8(struct1 s);
         short struct_field_Signed16(struct1 s);
         int struct_field_Signed32(struct1 s);
-        long struct_field_Signed64(struct1 s);
+        @LongLong long struct_field_Signed64(struct1 s);
         float struct_field_Float32(struct1 s);
         double struct_field_Float64(struct1 s);
         short struct_align_Signed16(Int16Align s);
@@ -322,7 +322,7 @@ public class StructureTest {
         UnsignedLongTest s = new UnsignedLongTest();
         final long MAGIC = (long) Integer.MAX_VALUE + 1;
         s.ul.set(MAGIC);
-        assertEquals("Incorrect unsigned long value", (long) (int) MAGIC, s.ul.longValue());
+        assertEquals("Incorrect unsigned long value", MAGIC, s.ul.longValue());
     }
 
     private class InnerStruct extends Struct {
