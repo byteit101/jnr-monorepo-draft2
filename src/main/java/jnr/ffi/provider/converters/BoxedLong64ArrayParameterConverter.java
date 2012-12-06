@@ -1,11 +1,12 @@
 package jnr.ffi.provider.converters;
 
+import jnr.ffi.annotations.LongLong;
 import jnr.ffi.mapper.ToNativeContext;
 import jnr.ffi.mapper.ToNativeConverter;
 import jnr.ffi.provider.ParameterFlags;
 
 /**
- * Converts a Long[] array to a primitive long[] array parameter
+ * Converts a Long[] array to a primitive 64bit long[] array parameter
  */
 @ToNativeConverter.NoContext
 public class BoxedLong64ArrayParameterConverter implements ToNativeConverter<Long[], long[]> {
@@ -54,6 +55,7 @@ public class BoxedLong64ArrayParameterConverter implements ToNativeConverter<Lon
     }
 
     @Override
+    @LongLong
     public Class<long[]> nativeType() {
         return long[].class;
     }
