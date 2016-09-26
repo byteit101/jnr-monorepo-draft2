@@ -41,7 +41,7 @@ import java.lang.annotation.Target;
  * @see Out
  */
 @Retention(RetentionPolicy.RUNTIME)
-@Target(ElementType.PARAMETER)
+@Target({ ElementType.PARAMETER, ElementType.ANNOTATION_TYPE })
 public @interface Clear {
 
 }
