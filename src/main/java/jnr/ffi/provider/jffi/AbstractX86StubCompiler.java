@@ -91,7 +91,7 @@ abstract class AbstractX86StubCompiler extends StubCompiler {
                     pm.freePages(memory, (int) pageCount);
                 }
             } catch (Throwable t) {
-                Logger.getLogger(getClass().getName()).log(Level.WARNING, 
+                Logger.getLogger(getClass().getName()).log(Level.WARNING,
                     "Exception when freeing native pages: %s", t.getLocalizedMessage());
             } finally {
                 super.finalize();
